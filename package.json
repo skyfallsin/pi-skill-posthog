@@ -1,0 +1,15 @@
+{
+  "name": "pi-skill-posthog",
+  "version": "1.0.0",
+  "description": "pi skill for querying PostHog analytics via HogQL",
+  "keywords": ["pi-package"],
+  "license": "MIT",
+  "author": "Pradeep Elankumaran",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/skyfallsin/pi-skill-posthog"
+  },
+  "pi": {
+    "skills": ["."]
+  }
+}
