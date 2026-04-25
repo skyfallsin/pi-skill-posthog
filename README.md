@@ -60,3 +60,13 @@ Time functions: `now()`, `interval N day/hour/minute`, `toDate()`, `toStartOfDay
 ## License
 
 MIT
+
+## Pi Ecosystem
+
+| Package | Description |
+|---------|-------------|
+| [pi-mem](https://github.com/jo-inc/pi-mem) | Persistent markdown memory for coding agents |
+| [pi-reflect](https://github.com/jo-inc/pi-reflect) | Self-improving behavioral files |
+| [pi-boss](https://github.com/skyfallsin/pi-boss) | Multi-agent orchestration via tmux |
+| [pi-room](https://github.com/skyfallsin/pi-room) | Multi-agent awareness and coordination |
+| [pi-vertex-anthropic](https://github.com/skyfallsin/pi-vertex-anthropic) | Claude via Google Cloud Vertex AI |
